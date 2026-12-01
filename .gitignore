@@ -1,0 +1,24 @@
+# Visual Studio and CMake state
+.vs/
+.idea/
+out/
+build/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+Makefile
+
+# Build products
+FounderUpdater.exe
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.res
+
+# Runtime logs
+*.log
